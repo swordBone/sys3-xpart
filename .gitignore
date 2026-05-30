@@ -1,0 +1,13 @@
+build/
+log
+*.vcd
+*.o
+*.d
+*.elf
+*.bin
+*.asm
+*.map
+System.map
+vmlinux
+kernel/arch/riscv/boot/
+.user_main
